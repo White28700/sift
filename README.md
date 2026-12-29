@@ -2,7 +2,11 @@
 
 A web search engine built on the [Exa](https://exa.ai) search API that cleans up its results: no duplicates, no login pages, just readable snippets. It started as a terminal program from a Codédex guided project, and I extended it into a full web app with Streamlit.
 
-**Live demo:** _add your Streamlit link here_
+**[Try it live →](https://white28700-sift-app-77cqid.streamlit.app/)**
+
+![sift search results](docs/screenshot.png)
+
+> The free host puts the app to sleep when it isn't used for a while. If you see a "wake up" button, click it and give it about 30 seconds.
 
 ## Features
 
